@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --paper: #efeae0;
+  --paper-deep: #e4ddd0;
+  --surface: #fffdf8;
+  --ink: #1c211e;
+  --ink-muted: #5c655e;
+  --forest: #1b3328;
+  --forest-deep: #122118;
+  --line: #d9d1c3;
+  --warn: #9a3412;
+  --warn-bg: #f8ebe4;
+  --money: #7a5414;
+  --ok: #1f6b3a;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--paper);
+  --color-paper-deep: var(--paper-deep);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-forest: var(--forest);
+  --color-forest-deep: var(--forest-deep);
+  --color-line: var(--line);
+  --color-rule: var(--line);
+  --color-warn: var(--warn);
+  --color-warn-bg: var(--warn-bg);
+  --color-money: var(--money);
+  --color-ok: var(--ok);
+  --font-sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Palatino Linotype", Palatino, Georgia, serif;
+  --shadow-sheet: 0 1px 2px rgba(28, 24, 16, 0.05), 0 10px 28px rgba(28, 24, 16, 0.05);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  background: var(--paper);
+  color: var(--ink);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), "Segoe UI", sans-serif;
+  min-height: 100%;
+}
+
+::selection {
+  background: #d5e4d6;
+  color: var(--ink);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+input,
+select,
+button {
+  font: inherit;
 }
